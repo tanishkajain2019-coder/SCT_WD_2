@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Precision Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome icons for clean controls visual indicator -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="stopwatch-container">
+        <!-- Main Time Display Panels -->
+        <div class="display-wrapper">
+            <div class="time-display" id="mainDisplay">00:00:00<span class="ms-display">.00</span></div>
+        </div>
+
+        <!-- Controls Framework Layer -->
+        <div class="controls-row">
+            <button id="lapBtn" class="btn btn-secondary" disabled>
+                <i class="fa-solid fa-flag"></i> Lap
+            </button>
+            
+            <button id="startPauseBtn" class="btn btn-start">
+                <i class="fa-solid fa-play" id="startIcon"></i> Start
+            </button>
+            
+            <button id="resetBtn" class="btn btn-secondary" disabled>
+                <i class="fa-solid fa-rotate-left"></i> Reset
+            </button>
+        </div>
+
+        <!-- Laps Log History Panel Container -->
+        <div class="laps-container" id="lapsContainer" style="display: none;">
+            <div class="laps-header">
+                <span>Lap</span>
+                <span>Split Time</span>
+                <span>Total Time</span>
+            </div>
+            <ul class="laps-list" id="lapsList">
+                <!-- Dynamically generated list items go here -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
